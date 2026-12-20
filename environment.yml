@@ -1,23 +1,11 @@
 name: pakprospect
-channels:
-  - conda-forge
+channels: [conda-forge]
 dependencies:
   - python=3.11
-  - numpy>=1.26
-  - pandas>=2.1
-  - scipy>=1.11
-  - scikit-learn>=1.4
+  - numpy>=1.24
+  - scipy>=1.10
+  - pandas>=2.0
+  - scikit-learn>=1.3
   - xgboost>=2.0
-  - shap>=0.44
-  - rasterio>=1.3
-  - geopandas>=0.14
-  - pyogrio>=0.7
-  - shapely>=2.0
-  - pyproj>=3.6
-  - fsspec>=2023.12
-  - aiohttp>=3.9
-  - requests>=2.31
-  - xlrd>=2.0
-  - matplotlib>=3.8
-  - cartopy>=0.22
+  - statsmodels>=0.14
   - pytest>=7
